@@ -31,9 +31,13 @@ for (let i=0; i<teachers.length; i++){
 console.log(longNames);
 
 // 3. Rimuovi 'Ed' dall'array teachers
-teachers.splice(5, 1)
-console.log(teachers);
-
+const removeName=[]
+for (let i=0; i<teachers.length; i++){
+  if(teachers[i].length>=3){
+    removeName.push(teachers[i])
+  }
+}
+console.log(removeName);
 
 // 4. Verifica se 'Fabio' è presente nell'array teachers
 // e salva il risultato nella variabile isFabioPresent
